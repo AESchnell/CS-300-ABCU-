@@ -1,1 +1,19 @@
-# CS-300-ABCU-
+1. What was the problem you were solving in the projects for this course?
+   
+The core problem I was solving throughout this course was how to efficiently store, manage, search, and display structured data using appropriate data structures. Specifically, the projects focused on loading course data from a file, organizing it in memory, and allowing users to perform operations such as searching for individual items, listing all items in sorted order, and validating relationships like prerequisites. The challenge was not just getting the program to work, but choosing a solution that scaled well, avoided unnecessary complexity, and behaved predictably as the data set grew. These projects emphasized real-world constraints such as performance, correctness, and usability rather than just producing output.
+
+3. How did you approach the problem? Consider why data structures are important to understand.
+   
+I approached the problem by first breaking it down into clear steps using pseudocode. This allowed me to think through the logic without being distracted by syntax. Once the flow was clear, I evaluated different data structures based on how the data would be accessed, modified, and displayed. Understanding data structures was critical because each structure comes with trade offs in time complexity, memory usage, and implementation complexity. For example, choosing between vectors, hash tables, and trees required understanding how often data would be searched versus inserted or iterated over. By analyzing Big O performance and matching the data structure to the problem requirements, I was able to make intentional design decisions instead of defaulting to whatever was easiest to code.
+
+4. How did you overcome any roadblocks you encountered while going through the activities or project?
+   
+Most roadblocks came from either logic gaps or edge cases rather than syntax errors. I addressed these by stepping back to the pseudocode and walking through the program flow line by line, often with sample input. When something did not behave as expected, I isolated that section of code and verified assumptions about how the data structure behaved. In some cases, this meant reworking how data was stored or accessed, such as ensuring consistent key formatting, handling duplicate entries, or validating relationships between objects. Iterative testing and incremental changes helped prevent small issues from turning into larger failures.
+
+5. How has your work on this project expanded your approach to designing software and developing programs?
+
+This project pushed me to think more deliberately about design before implementation. Instead of immediately writing code, I now focus on understanding the problem domain, identifying constraints, and selecting tools that align with those constraints. The emphasis on performance analysis and comparison between different approaches reinforced that there is rarely a single “correct” solution. Instead, good software design is about making informed trade-offs. This mindset will carry forward into future projects, especially larger ones where poor early design choices can be costly to fix later.
+
+6. How has your work on this project evolved the way you write programs that are maintainable, readable, and adaptable?
+
+My approach to writing code has become more structured and intentional. I place more emphasis on clear naming, consistent formatting, and in line comments that explain why something is done, not just what is done. This helps the program becomes easier to follow and modify. I also think more about future changes, such as how easily a new feature could be added or a data source swapped out. This project reinforced that maintainable code is not just about passing current requirements, but about making future work easier for both myself and other developers.
